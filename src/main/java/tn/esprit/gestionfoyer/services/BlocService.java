@@ -87,17 +87,17 @@ public class BlocService implements IBloc {
 
     @Override
     public List<Bloc> findByFoyerIsNull() {
-        return blocRepository.findByFoyerIsNull();
+        return blocRepository.findByFoyersIsNull();
     }
 
     @Override
     public List<Bloc> findByCapaciteGreaterThan30() {
-      return blocRepository.findByCapaciteGreaterThan(30);
+      return blocRepository.findByCapaciteBlocGreaterThan(30);
     }
 
     @Override
     public List<Bloc> getBlocsCommencentParA() {
-        return blocRepository.findByNomStartingWith("A");
+        return blocRepository.findByNomBlocStartingWith("A");
     }
 
     @Override

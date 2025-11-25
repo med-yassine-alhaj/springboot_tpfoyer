@@ -42,4 +42,9 @@ public class UniversiteController{
         return universiteService.findAllUniversites();
     }
 
+    @GetMapping("/universite/{adresse}")
+    List<Universite> findAllUniversiteByAdresse(@PathVariable("adresse")String adresse){
+        return universiteService.retriveUniversitebyAdresse(adresse);
+    }
+
 }

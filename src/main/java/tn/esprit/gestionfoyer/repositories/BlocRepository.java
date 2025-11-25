@@ -8,8 +8,8 @@ import java.util.List;
 
 @Repository
 public interface BlocRepository extends JpaRepository<Bloc, Long> {
-    List<Bloc> findByFoyerIsNull();
-    List<Bloc> findByCapaciteGreaterThan(int capacite);
-    List<Bloc> findByNomStartingWith(String prefix);
-    List<Bloc> findByNomBlocStartingWithAndCapaciteBlocGreaterThan(String prefix , int capacite);
+    List<Bloc> findByFoyersIsNull();
+    List<Bloc> findByCapaciteBlocGreaterThan(long capaciteBloc);
+    List<Bloc> findByNomBlocStartingWith(String prefix);
+    List<Bloc> findByNomBlocStartingWithAndCapaciteBlocGreaterThan(String prefix , long capacite);
 }

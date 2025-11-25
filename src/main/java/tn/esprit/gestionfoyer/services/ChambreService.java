@@ -41,6 +41,11 @@ public class ChambreService implements IChambre {
 
     @Override
     public List<Chambre> findByType(String type) {
-        return chambreRepository.findByType(type);
+        return chambreRepository.findByTypeChambre(type);
+    }
+
+    @Override
+    public List<Chambre> findByReservationChambres(String idreservation) {
+        return chambreRepository.findByReservation(idreservation);
     }
 }

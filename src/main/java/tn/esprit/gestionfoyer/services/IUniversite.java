@@ -10,4 +10,5 @@ public interface IUniversite {
     void deleteUniversite(long IdUniversite);
     List<Universite> findAllUniversites();
     Universite findUniversiteById(long IdUniversite);
+    List<Universite>retriveUniversitebyAdresse(String adresse);
 }

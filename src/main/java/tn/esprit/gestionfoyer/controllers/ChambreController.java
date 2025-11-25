@@ -15,6 +15,7 @@ public class ChambreController {
 
     final ChambreService chambreService;
 
+
     @PostMapping("/addChambre")
     Chambre addChambre(@RequestBody Chambre chambre) {
         return chambreService.addOrUpdateChambre(chambre);
@@ -48,4 +49,11 @@ public class ChambreController {
         return chambreService.findByType(type);
     }
 
-}
+
+    @GetMapping("/getChambres/reservation/{id_r}")
+        public List<Chambre> findByReservationChambres(@PathVariable String id_r){
+            return chambreService.findByReservationChambres(id_r);
+        }
+    }
+
+

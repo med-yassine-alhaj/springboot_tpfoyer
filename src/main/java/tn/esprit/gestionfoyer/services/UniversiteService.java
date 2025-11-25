@@ -34,4 +34,9 @@ public class UniversiteService implements IUniversite {
     public Universite findUniversiteById(long IdUniversite) {
         return universiteRepository.findById(IdUniversite).get();
     }
+
+    @Override
+    public List<Universite> retriveUniversitebyAdresse(String adresse) {
+        return universiteRepository.retriveUniversitebyAdresse(adresse);
+    }
 }
